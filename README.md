@@ -1,3 +1,5 @@
+# Enhanced repack of https://github.com/Lynxist/lynx_shells
+
 ## Info 
 
 **Lynx Shells** is a set of housing/apartment shells for your FiveM server. There is 3 different shells to choose from that come furnished and unfurnished (6 total)
